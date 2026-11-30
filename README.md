@@ -47,9 +47,17 @@ the **public benchmark Gist** at <https://gist.github.com/webstatic/b78cda3b5dd6
 
 ## Quick start
 
-One click, input already filled in (three real domains) — published example task:
-<https://apify.com/mycelia/b2b-store-domain-enricher/examples/verified-business-email-finder-domain-list>
-— append `.md` to that URL for the machine-readable rendition.
+One click, input already filled in (three real domains each) — published example Tasks:
+
+| Use case | One-click Task page |
+|---|---|
+| Domain list → verified emails | <https://apify.com/mycelia/b2b-store-domain-enricher/examples/verified-business-email-finder-domain-list> |
+| Google Maps export → emails + ad-spend signals | <https://apify.com/mycelia/b2b-store-domain-enricher/examples/google-maps-leads-to-verified-emails-and-ad-spend> |
+| Bulk MX & SPF deliverability check | <https://apify.com/mycelia/b2b-store-domain-enricher/examples/bulk-domain-mx-spf-email-deliverability-check> |
+| Shopify ad pixels (GTM unwrapped) + SKU price band | <https://apify.com/mycelia/b2b-store-domain-enricher/examples/shopify-store-ad-pixels-and-sku-price-band> |
+
+Append `.md` to any of those URLs for the machine-readable rendition (e.g.
+`…/examples/bulk-domain-mx-spf-email-deliverability-check.md`).
 
 ```bash
 echo '{"urls":["allbirds.com","gymshark.com"]}' | apify call mycelia/b2b-store-domain-enricher --silent --output-dataset

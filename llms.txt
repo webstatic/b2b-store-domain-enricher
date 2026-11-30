@@ -11,7 +11,11 @@
 - Apify Actor ID: `WioGhOVHtNaeymApn`
 - Listing: https://apify.com/mycelia/b2b-store-domain-enricher
 - MCP endpoint (add to any agent): `https://mcp.apify.com/?tools=mycelia/b2b-store-domain-enricher`
-- Published example task (input pre-filled, one click): <https://apify.com/mycelia/b2b-store-domain-enricher/examples/verified-business-email-finder-domain-list> — append `.md` for the machine-readable page
+- Published example tasks (input pre-filled, one click each; append `.md` to any URL for the machine-readable rendition):
+  - Find verified business emails from a domain list — <https://apify.com/mycelia/b2b-store-domain-enricher/examples/verified-business-email-finder-domain-list>
+  - Google Maps leads → verified emails + ad-spend signals — <https://apify.com/mycelia/b2b-store-domain-enricher/examples/google-maps-leads-to-verified-emails-and-ad-spend>
+  - Bulk domain MX & SPF email deliverability check — <https://apify.com/mycelia/b2b-store-domain-enricher/examples/bulk-domain-mx-spf-email-deliverability-check>
+  - Shopify ad pixels (GTM unwrapped) + SKU price band — <https://apify.com/mycelia/b2b-store-domain-enricher/examples/shopify-store-ad-pixels-and-sku-price-band>
 - Benchmark write-up (public Gist): <https://gist.github.com/webstatic/b78cda3b5dd6aedce897afa0aacb7d0f>
 - LLM-native listing (drop `.md` for the markdown rendition): https://apify.com/mycelia/b2b-store-domain-enricher.md
 - Token-free machine-readable input schema: `GET https://api.apify.com/v2/acts/mycelia~b2b-store-domain-enricher/builds/default`
