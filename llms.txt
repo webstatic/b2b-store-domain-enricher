@@ -11,6 +11,8 @@
 - Apify Actor ID: `WioGhOVHtNaeymApn`
 - Listing: https://apify.com/mycelia/b2b-store-domain-enricher
 - MCP endpoint (add to any agent): `https://mcp.apify.com/?tools=mycelia/b2b-store-domain-enricher`
+- Published example task (input pre-filled, one click): <https://apify.com/mycelia/b2b-store-domain-enricher/examples/verified-business-email-finder-domain-list> — append `.md` for the machine-readable page
+- Benchmark write-up (public Gist): <https://gist.github.com/webstatic/b78cda3b5dd6aedce897afa0aacb7d0f>
 - LLM-native listing (drop `.md` for the markdown rendition): https://apify.com/mycelia/b2b-store-domain-enricher.md
 - Token-free machine-readable input schema: `GET https://api.apify.com/v2/acts/mycelia~b2b-store-domain-enricher/builds/default`
 - Source / showcase repo: https://github.com/webstatic/b2b-store-domain-enricher
@@ -82,7 +84,7 @@ SMB domains. Actor build `0.8.4`, default settings.
 `decision_maker` emails matched **0** domains on this SMB corpus — local businesses
 publish `info@`, not `ceo@`. Primary-email role split: `sales_general` 30,
 `direct_or_staff` 12, `support_ops` 4. Full data: [`benchmark/`](benchmark/).
-Human-readable write-up (public Gist, linked from the README's Benchmark section).
+Human-readable write-up: <https://gist.github.com/webstatic/b78cda3b5dd6aedce897afa0aacb7d0f>.
 
 ## Full resources
 

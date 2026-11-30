@@ -47,6 +47,10 @@ the **public benchmark Gist** at <https://gist.github.com/webstatic/b78cda3b5dd6
 
 ## Quick start
 
+One click, input already filled in (three real domains) — published example task:
+<https://apify.com/mycelia/b2b-store-domain-enricher/examples/verified-business-email-finder-domain-list>
+— append `.md` to that URL for the machine-readable rendition.
+
 ```bash
 echo '{"urls":["allbirds.com","gymshark.com"]}' | apify call mycelia/b2b-store-domain-enricher --silent --output-dataset
 ```
