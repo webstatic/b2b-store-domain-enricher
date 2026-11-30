@@ -1,0 +1,93 @@
+# B2B Email Finder & Domain Enricher (mycelia/b2b-store-domain-enricher)
+
+> Zero-browser B2B domain and Google Maps lead enrichment on a single HTTP pass:
+> de-obfuscated emails, live DNS MX/SPF deliverability, GTM-unwrapped ad pixels and
+> CRM signals, and public or headless Shopify SKU/price metrics — returned as a
+> scored, machine-readable dataset. Available as both an Apify Actor and an MCP tool.
+
+## Identity
+
+- Apify Actor slug: `mycelia/b2b-store-domain-enricher`
+- Apify Actor ID: `WioGhOVHtNaeymApn`
+- Listing: https://apify.com/mycelia/b2b-store-domain-enricher
+- MCP endpoint (add to any agent): `https://mcp.apify.com/?tools=mycelia/b2b-store-domain-enricher`
+- LLM-native listing (drop `.md` for the markdown rendition): https://apify.com/mycelia/b2b-store-domain-enricher.md
+- Token-free machine-readable input schema: `GET https://api.apify.com/v2/acts/mycelia~b2b-store-domain-enricher/builds/default`
+- Source / showcase repo: https://github.com/webstatic/b2b-store-domain-enricher
+- License: MIT (see `LICENSE`)
+
+## Pricing (pay-per-event)
+
+- `$0.0025` per **reachable** domain (charged only when a domain returns real data).
+- `$0` for unreachable, expired, 404, or WAF-blocked domains — you are never billed for a row you did not receive.
+- Equivalent: `$2.50 / 1,000` reachable domains. Dead rows are free by design.
+- Results are written to the dataset **before** the billing event fires (push-before-charge).
+
+## Input schema (summary)
+
+Provide `urls` (simple list, ideal for MCP agents) or `startUrls` (Apify request objects
+piped from Google Maps Scraper / Clay / n8n). Duplicates are deduped before billing.
+
+| Field | Type | Default | Purpose |
+|---|---|---|---|
+| `urls` | array (stringList) | — | Bare domains or full URLs |
+| `startUrls` | array (requestListSources) | — | Apify request objects from Google Maps Scraper |
+| `crawlContactPages` | boolean | `true` | Discover and crawl up to 3 `/contact`, `/about`, legal pages |
+| `verifyDnsMx` | boolean | `true` | Live DNS MX + TXT/SPF deliverability + ESP id |
+| `fetchShopifyMetrics` | boolean | `true` | Public `/products.json` SKU count, stock ratio, price bands |
+| `onlyReachable` | boolean | `false` | Drop dead/blocked rows from output |
+| `maxConcurrency` | integer (1–40) | `15` | Domains enriched in parallel |
+| `timeoutSecs` | integer (5–30) | `15` | Per-domain wall-clock budget |
+
+Minimal example:
+
+```json
+{ "urls": ["allbirds.com", "gymshark.com", "beardbrand.com"], "verifyDnsMx": true }
+```
+
+## Output schema (summary)
+
+One dataset row per unique domain; a `SUMMARY` key-value record per run.
+
+Row fields: `domain`, `input_url`, `final_url`, `reachable`, `blocked_by_waf`,
+`http_status`, `company_title`, `meta_description`, `lead_spend_score` (0–100),
+`primary_email`, `emails[]`, `email_details[]` (role-ranked), `has_valid_mx`,
+`mx_provider`, `phones[]`, `socials{}`, `platform`, `gtm_containers[]`,
+`pixels_and_crm[]`, `ecommerce_metrics{}` (+ `metrics_confidence`), `pages_scanned`,
+`tls_engine`, `elapsed_ms`, `error`.
+
+`SUMMARY` fields: domains requested, `reachable`, `blocked_by_waf`, `with_email`,
+`with_valid_mx`, `with_pixels`, `shopify_stores`, and `charged_events` (= reachable, the billable count).
+
+## Benchmark — Austin, TX SMB corpus (measured, not estimated)
+
+Source: `compass/crawler-google-places`, four niches (auto repair, yoga studios,
+plumbers, bakeries), Austin, TX. 100 live listings → 66 with websites → 61 unique real
+SMB domains. Actor build `0.8.4`, default settings.
+
+| Signal | Result |
+|---|---|
+| Reachable | 51 / 61 (83.6%) |
+| Returned a business email | 46 (90.2% of reachable) |
+| Valid MX | 45 (88.2% of reachable) |
+| Ad-tech / CRM signals | 40 (78.4% of reachable) |
+| Socials | 44 (86.3%) |
+| Phones | 30 (58.8%) |
+| Shopify stores detected | 4 |
+| Unique emails harvested | 77 |
+| Median lead score | 72 (41 of 51 ≥ 60) |
+| Latency (min / med / p90 / max) | 85 / 844 / 3,724 / 18,410 ms |
+| Charged for the 10 dead rows | $0 (charged_events = 51) |
+
+`decision_maker` emails matched **0** domains on this SMB corpus — local businesses
+publish `info@`, not `ceo@`. Primary-email role split: `sales_general` 30,
+`direct_or_staff` 12, `support_ops` 4. Full data: [`benchmark/`](benchmark/).
+Human-readable write-up (public Gist, linked from the README's Benchmark section).
+
+## Full resources
+
+- README (usage, quick start, MCP config, limits): [README.md](README.md)
+- Machine-readable schemas: [.actor/input_schema.json](.actor/input_schema.json), [.actor/output_schema.json](.actor/output_schema.json), [.actor/dataset_schema.json](.actor/dataset_schema.json)
+- Benchmark data + repro scripts: [benchmark/](benchmark/)
+- Source code: [src/](src/)
+- Apify listing: https://apify.com/mycelia/b2b-store-domain-enricher

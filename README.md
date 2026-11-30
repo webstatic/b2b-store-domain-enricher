@@ -42,6 +42,9 @@ Run over **100 live Google Maps listings** (Austin, TX — auto repair, yoga stu
 Honest caveats are in [Limits](#limits) — including that `decision_maker` matched **0** domains on
 this SMB corpus, because SMB sites publish `info@`.
 
+Full human-readable write-up (methodology, the three surprises, per-event billing rationale):
+the **public benchmark Gist** at <https://gist.github.com/webstatic/b78cda3b5dd6aedce897afa0aacb7d0f>.
+
 ## Quick start
 
 ```bash
@@ -131,4 +134,6 @@ checkout-interstitial recovery, and Cloudflare `data-cfemail` decoding.
 
 ## License
 
-Not yet declared.
+[MIT](LICENSE) © 2026 Mycelia
+
+Machine-readable summary for AI agents: [`llms.txt`](llms.txt).
