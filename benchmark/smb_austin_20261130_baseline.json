@@ -1,0 +1,1959 @@
+[
+ {
+  "domain": "oneyogahouse.com",
+  "reachable": false,
+  "blocked_by_waf": false,
+  "error": "HTTP 502",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 85,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "verayoga.com",
+  "reachable": false,
+  "blocked_by_waf": false,
+  "error": "HTTP 404",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 109,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "hot8yoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@hot8yoga.com",
+  "emails": [
+   "info@hot8yoga.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@hot8yoga.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/hot8yoga",
+   "facebook": "https://www.facebook.com/hot8yoga"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Meta Pixel",
+   "TikTok Pixel"
+  ],
+  "platform": "Webflow",
+  "lead_spend_score": 83,
+  "elapsed_ms": 666,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "indigotribeyoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@indigotribeyoga.com",
+  "emails": [
+   "info@indigotribeyoga.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@indigotribeyoga.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "microsoft_365",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/indigotribeyoga"
+  },
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 49,
+  "elapsed_ms": 755,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "heatwise-studio.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@heatwise-studio.com",
+  "emails": [
+   "info@heatwise-studio.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@heatwise-studio.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/jadezimmerman",
+   "tiktok": "https://www.tiktok.com/@heatwiseyoga"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Meta Pixel",
+   "SendGrid"
+  ],
+  "platform": "Webflow",
+  "lead_spend_score": 83,
+  "elapsed_ms": 784,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "idhotyoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@idhotyoga.com",
+  "emails": [
+   "info@idhotyoga.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@idhotyoga.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "212-353-8859",
+   "9176013714"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/fiercegracenyc"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager"
+  ],
+  "platform": "Wix",
+  "lead_spend_score": 82,
+  "elapsed_ms": 1064,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "thepuppysphere.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@doggos.ca",
+  "emails": [
+   "info@doggos.ca"
+  ],
+  "email_details": [
+   {
+    "email": "info@doggos.ca",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "linkedin": "https://www.linkedin.com/company/doggos-events",
+   "instagram": "https://www.instagram.com/thepuppysphere",
+   "facebook": "https://www.facebook.com/thepuppysphere",
+   "tiktok": "https://www.tiktok.com/@thepuppysphere",
+   "youtube": "https://www.youtube.com/@thepuppysphere"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Gorgias",
+   "Klaviyo",
+   "Meta Pixel",
+   "Microsoft Clarity",
+   "Shop Pay",
+   "Yotpo Reviews"
+  ],
+  "platform": "Shopify",
+  "lead_spend_score": 92,
+  "elapsed_ms": 1311,
+  "pages_scanned": 4
+ },
+ {
+  "domain": "warriorbridge.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "warriorbridge@gmail.com",
+  "emails": [
+   "warriorbridge@gmail.com"
+  ],
+  "email_details": [
+   {
+    "email": "warriorbridge@gmail.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [],
+  "socials": {
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Meta Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 79,
+  "elapsed_ms": 1349,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "urbanstudiosnyc.carrd.co",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "support@urbanstudiosnyc.com",
+  "emails": [
+   "support@urbanstudiosnyc.com"
+  ],
+  "email_details": [
+   {
+    "email": "support@urbanstudiosnyc.com",
+    "role": "support_ops"
+   }
+  ],
+  "has_valid_mx": false,
+  "mx_provider": "none",
+  "phones": [
+   "7183143279"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/urbanstudio_nyc"
+  },
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 47,
+  "elapsed_ms": 1364,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "corepoweryoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "partnerships@corepoweryoga.com",
+  "emails": [
+   "partnerships@corepoweryoga.com",
+   "annishia.mckoy@corepoweryoga.com",
+   "mediainquiries@corepoweryoga.com",
+   "ny-downtownbrooklyn@corepoweryoga.com",
+   "privacy@corepoweryoga.com",
+   "corepoweryoga@azionepr.com"
+  ],
+  "email_details": [
+   {
+    "email": "partnerships@corepoweryoga.com",
+    "role": "sales_general"
+   },
+   {
+    "email": "annishia.mckoy@corepoweryoga.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "mediainquiries@corepoweryoga.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "ny-downtownbrooklyn@corepoweryoga.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "privacy@corepoweryoga.com",
+    "role": "support_ops"
+   },
+   {
+    "email": "corepoweryoga@azionepr.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [
+   "8334482561",
+   "+1-833-448-2561"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/corepoweryoga",
+   "facebook": "https://www.facebook.com/CorePowerYoga",
+   "x": "https://twitter.com/CorePowerYoga",
+   "tiktok": "https://www.tiktok.com/@corepoweryogaofficial"
+  },
+  "pixels_and_crm": [
+   "Amazon SES",
+   "Klaviyo",
+   "SendGrid"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 80,
+  "elapsed_ms": 1027,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "abhayayoga.com",
+  "reachable": false,
+  "blocked_by_waf": false,
+  "error": "Failed to perform, curl: (52) Empty reply from server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 1678,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "brooklynyogaproject.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "brooklynyogaproject@gmail.com",
+  "emails": [
+   "brooklynyogaproject@gmail.com"
+  ],
+  "email_details": [
+   {
+    "email": "brooklynyogaproject@gmail.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "(917) 909-0412"
+  ],
+  "socials": {
+   "instagram": "http://instagram.com/brooklynyogaproject",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 76,
+  "elapsed_ms": 784,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "thestudio.yoga",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@thestudio.yoga",
+  "emails": [
+   "info@thestudio.yoga"
+  ],
+  "email_details": [
+   {
+    "email": "info@thestudio.yoga",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "917 639 3878"
+  ],
+  "socials": {
+   "instagram": "http://instagram.com/thestudio.yoga",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Stripe"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 76,
+  "elapsed_ms": 187,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "tangerine.yoga",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "hello@tangerine.yoga",
+  "emails": [
+   "hello@tangerine.yoga"
+  ],
+  "email_details": [
+   {
+    "email": "hello@tangerine.yoga",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "718-855-8622"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/tangerineyoga",
+   "facebook": "https://www.facebook.com/tangerineyoga"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Microsoft Clarity"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 81,
+  "elapsed_ms": 180,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "caraauto.com",
+  "reachable": false,
+  "blocked_by_waf": false,
+  "error": "HTTP 401",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 154,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "manhattanautocare.com",
+  "reachable": false,
+  "blocked_by_waf": false,
+  "error": "HTTP 404",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": false,
+  "mx_provider": "none",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 175,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "puppyyogaus.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "help@puppyyogaus.com",
+  "emails": [
+   "help@puppyyogaus.com"
+  ],
+  "email_details": [
+   {
+    "email": "help@puppyyogaus.com",
+    "role": "support_ops"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/puppyyoga.usa",
+   "tiktok": "https://www.tiktok.com/@puppyyogausa"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Hotjar",
+   "Judge.me Reviews",
+   "Klaviyo",
+   "Meta Pixel",
+   "Microsoft Ads (UET)",
+   "Microsoft Clarity",
+   "Shop Pay"
+  ],
+  "platform": "Shopify",
+  "lead_spend_score": 88,
+  "elapsed_ms": 686,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "newxcell.com",
+  "reachable": false,
+  "blocked_by_waf": false,
+  "error": "HTTP 404",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 487,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "gthryoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "hello@gthryoga.com",
+  "emails": [
+   "hello@gthryoga.com"
+  ],
+  "email_details": [
+   {
+    "email": "hello@gthryoga.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4",
+   "Mailchimp"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 69,
+  "elapsed_ms": 672,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "hybrid-auto-tech-inc.slue.io",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": false,
+  "mx_provider": "none",
+  "phones": [
+   "+1 212-582-8877"
+  ],
+  "socials": {},
+  "pixels_and_crm": [
+   "Google Analytics 4"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 28,
+  "elapsed_ms": 620,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "repairguysservicecenter.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@repairguysservicecenter.com",
+  "emails": [
+   "info@repairguysservicecenter.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@repairguysservicecenter.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "+17182553636"
+  ],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 53,
+  "elapsed_ms": 423,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "yogaspace.nyc",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "hi@yogaspace.nyc",
+  "emails": [
+   "hi@yogaspace.nyc"
+  ],
+  "email_details": [
+   {
+    "email": "hi@yogaspace.nyc",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [
+   "(347) 975-1173"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/yogaspace.nyc",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Meta Pixel",
+   "TikTok Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 91,
+  "elapsed_ms": 674,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "autoactuality.com",
+  "reachable": false,
+  "blocked_by_waf": true,
+  "error": "blocked_by_waf (HTTP 403)",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 718,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "kalayogabk.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@kalayogabk.com",
+  "emails": [
+   "info@kalayogabk.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@kalayogabk.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/kalayogabk",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Meta Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 83,
+  "elapsed_ms": 984,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "yoganebula.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 25,
+  "elapsed_ms": 558,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "stmarksyoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@stmarksyoga.com",
+  "emails": [
+   "info@stmarksyoga.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@stmarksyoga.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "http://instagram.com/stmarksyoganyc",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Meta Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 68,
+  "elapsed_ms": 979,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "yo-bk.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@yo-bk.com",
+  "emails": [
+   "info@yo-bk.com",
+   "miami@yo-bk.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@yo-bk.com",
+    "role": "sales_general"
+   },
+   {
+    "email": "miami@yo-bk.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "917-740-7106",
+   "+19177407106",
+   "+17863963696"
+  ],
+  "socials": {
+   "instagram": "http://instagram.com/yo.bk",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4",
+   "Meta Pixel",
+   "SendGrid"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 86,
+  "elapsed_ms": 218,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "yogacommonstudio.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "hello@yogacommonstudio.com",
+  "emails": [
+   "hello@yogacommonstudio.com",
+   "julia@yogacommonstudio.com",
+   "andrea@yogacommonstudio.com",
+   "rachel@yogacommonstudio.com"
+  ],
+  "email_details": [
+   {
+    "email": "hello@yogacommonstudio.com",
+    "role": "sales_general"
+   },
+   {
+    "email": "julia@yogacommonstudio.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "andrea@yogacommonstudio.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "rachel@yogacommonstudio.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/yogacommonstudio",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [],
+  "platform": "Squarespace",
+  "lead_spend_score": 63,
+  "elapsed_ms": 844,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "asanasoulpractice.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "yogis@asanasoulpractice.com",
+  "emails": [
+   "yogis@asanasoulpractice.com"
+  ],
+  "email_details": [
+   {
+    "email": "yogis@asanasoulpractice.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "zoho_mail",
+  "phones": [
+   "1-201-792-5254",
+   "+ 201-792-5254"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/asanasoulpractice",
+   "facebook": "https://www.facebook.com/AsanaSoulPractice",
+   "tiktok": "https://www.tiktok.com/@asanasoulpracticeyoga",
+   "youtube": "https://www.youtube.com/@asanasoulpracticeyoga"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4"
+  ],
+  "platform": "Wix",
+  "lead_spend_score": 80,
+  "elapsed_ms": 459,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "yogasole.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@yogasole.com",
+  "emails": [
+   "info@yogasole.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@yogasole.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "(718) 635-1958"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/yogasole",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Meta Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 91,
+  "elapsed_ms": 1119,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "fyrayoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "support@blackbird.xyz",
+  "emails": [
+   "support@blackbird.xyz"
+  ],
+  "email_details": [
+   {
+    "email": "support@blackbird.xyz",
+    "role": "support_ops"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "+1 212-780-9642",
+   "+1 514-288-3863"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/fyrayoga",
+   "facebook": "https://www.facebook.com/fyrayoga",
+   "tiktok": "https://www.tiktok.com/@fyranyc"
+  },
+  "pixels_and_crm": [
+   "Amazon SES",
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Meta Pixel",
+   "SendGrid"
+  ],
+  "platform": "Webflow",
+  "lead_spend_score": 95,
+  "elapsed_ms": 1203,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "studiooso.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "hello@studiooso.com",
+  "emails": [
+   "hello@studiooso.com"
+  ],
+  "email_details": [
+   {
+    "email": "hello@studiooso.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "https://instagram.com/studiooso.nyc",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Meta Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 68,
+  "elapsed_ms": 999,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "suiyoga.com",
+  "reachable": false,
+  "blocked_by_waf": false,
+  "error": "HTTP 404",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 137,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "chinatownyoga.biz",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "chinatownyoga2025@gmail.com",
+  "emails": [
+   "chinatownyoga2025@gmail.com"
+  ],
+  "email_details": [
+   {
+    "email": "chinatownyoga2025@gmail.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "linkedin": "https://www.linkedin.com/company/wix-com",
+   "instagram": "https://www.instagram.com/wix",
+   "facebook": "https://www.facebook.com/wix",
+   "x": "https://www.twitter.com/wix"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4"
+  ],
+  "platform": "Wix",
+  "lead_spend_score": 72,
+  "elapsed_ms": 541,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "yogamaya.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@yogamaya.com",
+  "emails": [
+   "info@yogamaya.com",
+   "bryn@yogamaya.com",
+   "manager@yogamaya.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@yogamaya.com",
+    "role": "sales_general"
+   },
+   {
+    "email": "bryn@yogamaya.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "manager@yogamaya.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [
+   "212-510-7974",
+   "+1-212-510-7974"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/yogamayanewyork",
+   "facebook": "https://www.facebook.com/yogamayanewyork",
+   "x": "https://x.com/yogamayanewyork"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4",
+   "Mailchimp",
+   "Meta Pixel"
+  ],
+  "platform": "WordPress",
+  "lead_spend_score": 90,
+  "elapsed_ms": 757,
+  "pages_scanned": 4
+ },
+ {
+  "domain": "centeryoganyc.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "centeryoganyc@gmail.com",
+  "emails": [
+   "centeryoganyc@gmail.com"
+  ],
+  "email_details": [
+   {
+    "email": "centeryoganyc@gmail.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "microsoft_365",
+  "phones": [
+   "+18624196641"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/centeryoga.nyc",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Meta Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 91,
+  "elapsed_ms": 856,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "sunnysiderepairshop.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": false,
+  "mx_provider": "none",
+  "phones": [
+   "+19173964908",
+   "+17182336573"
+  ],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 23,
+  "elapsed_ms": 631,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "landbautorepair.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "landbautorepair@gmail.com",
+  "emails": [
+   "landbautorepair@gmail.com"
+  ],
+  "email_details": [
+   {
+    "email": "landbautorepair@gmail.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": false,
+  "mx_provider": "none",
+  "phones": [
+   "(718) 398-6228"
+  ],
+  "socials": {
+   "facebook": "https://www.facebook.com/L-B-Auto-Repair-103387677693650",
+   "x": "https://twitter.com/LBAutoRepair1"
+  },
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 51,
+  "elapsed_ms": 550,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "teamily.ai",
+  "reachable": false,
+  "blocked_by_waf": false,
+  "error": "HTTP 404",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 747,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "autorepairjerseycity.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "support@chariotautorentals.com",
+  "emails": [
+   "support@chariotautorentals.com"
+  ],
+  "email_details": [
+   {
+    "email": "support@chariotautorentals.com",
+    "role": "support_ops"
+   }
+  ],
+  "has_valid_mx": false,
+  "mx_provider": "none",
+  "phones": [
+   "(201) 824-3352"
+  ],
+  "socials": {
+   "facebook": "https://facebook.com/Chariot-Auto-Repair"
+  },
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 47,
+  "elapsed_ms": 605,
+  "pages_scanned": 4
+ },
+ {
+  "domain": "salernoservicestation.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "salernoautobody@gmail.com",
+  "emails": [
+   "salernoautobody@gmail.com"
+  ],
+  "email_details": [
+   {
+    "email": "salernoautobody@gmail.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [
+   "+18005588093",
+   "+17183844880"
+  ],
+  "socials": {
+   "facebook": "https://www.facebook.com/salernoservicestation"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 67,
+  "elapsed_ms": 878,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "theshala.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@theshala.com",
+  "emails": [
+   "info@theshala.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@theshala.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "zoho_mail",
+  "phones": [],
+  "socials": {
+   "instagram": "https://instagram.com/theshalanyc",
+   "facebook": "https://www.facebook.com/theshala"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4"
+  ],
+  "platform": "WordPress",
+  "lead_spend_score": 68,
+  "elapsed_ms": 1667,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "precisionautorepair.nyc",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@precisionautorepair.nyc",
+  "emails": [
+   "info@precisionautorepair.nyc"
+  ],
+  "email_details": [
+   {
+    "email": "info@precisionautorepair.nyc",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "microsoft_365",
+  "phones": [
+   "+17187862923"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/precisionautorepairnyc"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 62,
+  "elapsed_ms": 589,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "yogabox.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@yogabox.com",
+  "emails": [
+   "info@yogabox.com",
+   "jan@yogabox.com",
+   "privacy@yogabox.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@yogabox.com",
+    "role": "sales_general"
+   },
+   {
+    "email": "jan@yogabox.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "privacy@yogabox.com",
+    "role": "support_ops"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "3474770052",
+   "6193440300"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/yogabox",
+   "facebook": "https://www.facebook.com/yogaboxyoga"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager"
+  ],
+  "platform": "WordPress",
+  "lead_spend_score": 86,
+  "elapsed_ms": 4816,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "urbanclassicsautorepair.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "john@gmail.com",
+  "emails": [
+   "john@gmail.com",
+   "service@urbanclassicsnyc.com"
+  ],
+  "email_details": [
+   {
+    "email": "john@gmail.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "service@urbanclassicsnyc.com",
+    "role": "support_ops"
+   }
+  ],
+  "has_valid_mx": false,
+  "mx_provider": "none",
+  "phones": [
+   "(718) 622-8484",
+   "+17186228484"
+  ],
+  "socials": {
+   "facebook": "https://www.facebook.com/urbanclassicnyc"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 62,
+  "elapsed_ms": 1291,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "anyayoga.co",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@anyayoga.co",
+  "emails": [
+   "info@anyayoga.co"
+  ],
+  "email_details": [
+   {
+    "email": "info@anyayoga.co",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "https://instagram.com/anyayoga.nyc",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [],
+  "platform": "Squarespace",
+  "lead_spend_score": 63,
+  "elapsed_ms": 897,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "equinox.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "brian.ellis@equinox.com",
+  "emails": [
+   "brian.ellis@equinox.com",
+   "jake.exkorn@equinox.com",
+   "nyree.brown@equinox.com",
+   "abbas.alwazir@equinox.com",
+   "kelvin.acevedo@equinox.com",
+   "matthew.plotkin@equinox.com",
+   "erick.meromartinez@equinox.com"
+  ],
+  "email_details": [
+   {
+    "email": "brian.ellis@equinox.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "jake.exkorn@equinox.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "nyree.brown@equinox.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "abbas.alwazir@equinox.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "kelvin.acevedo@equinox.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "matthew.plotkin@equinox.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "erick.meromartinez@equinox.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "microsoft_365",
+  "phones": [
+   "3474352341"
+  ],
+  "socials": {
+   "linkedin": "https://www.linkedin.com/company/equinox",
+   "instagram": "https://www.instagram.com/equinox",
+   "facebook": "https://www.facebook.com/equinox",
+   "x": "https://x.com/equinox",
+   "youtube": "https://www.youtube.com/@Equinox"
+  },
+  "pixels_and_crm": [
+   "Amazon SES",
+   "Attentive",
+   "Klaviyo",
+   "LinkedIn Insight",
+   "Meta Pixel",
+   "Microsoft Ads (UET)",
+   "TikTok Pixel",
+   "Zendesk"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 85,
+  "elapsed_ms": 1046,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "theblockyoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "hello@theblockyoga.com",
+  "emails": [
+   "hello@theblockyoga.com"
+  ],
+  "email_details": [
+   {
+    "email": "hello@theblockyoga.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/theblockyoga",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Meta Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 68,
+  "elapsed_ms": 1118,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "iyiny.org",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@iyiny.org",
+  "emails": [
+   "info@iyiny.org"
+  ],
+  "email_details": [
+   {
+    "email": "info@iyiny.org",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "2129290585"
+  ],
+  "socials": {
+   "instagram": "http://instagram.com/integralyoganyc",
+   "facebook": "https://m.facebook.com/61098565882",
+   "x": "https://twitter.com/integralyoganyc"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4"
+  ],
+  "platform": "WordPress",
+  "lead_spend_score": 80,
+  "elapsed_ms": 1471,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "urbansoulsyoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@urbansoulsyoga.com",
+  "emails": [
+   "info@urbansoulsyoga.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@urbansoulsyoga.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "(201) 683-4002"
+  ],
+  "socials": {
+   "linkedin": "https://ae.linkedin.com/company/recession-proof-media"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4"
+  ],
+  "platform": "Wix",
+  "lead_spend_score": 72,
+  "elapsed_ms": 1260,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "jivamuktiyoganyc.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@jivamuktiyoganyc.com",
+  "emails": [
+   "info@jivamuktiyoganyc.com",
+   "tt@jivamuktiyoganyc.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@jivamuktiyoganyc.com",
+    "role": "sales_general"
+   },
+   {
+    "email": "tt@jivamuktiyoganyc.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "+16463890209"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/jivamuktiyoga.nyc",
+   "facebook": "https://www.facebook.com/JYCNYC"
+  },
+  "pixels_and_crm": [],
+  "platform": "Shopify",
+  "lead_spend_score": 71,
+  "elapsed_ms": 3724,
+  "pages_scanned": 4
+ },
+ {
+  "domain": "soukstudio.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@soukstudio.com",
+  "emails": [
+   "info@soukstudio.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@soukstudio.com",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "929.459.8938"
+  ],
+  "socials": {
+   "instagram": "https://www.instagram.com/souk.studio"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Hotjar",
+   "Meta Pixel"
+  ],
+  "platform": "WooCommerce",
+  "lead_spend_score": 87,
+  "elapsed_ms": 559,
+  "pages_scanned": 4
+ },
+ {
+  "domain": "omfactory.yoga",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@omfactory.yoga",
+  "emails": [
+   "info@omfactory.yoga"
+  ],
+  "email_details": [
+   {
+    "email": "info@omfactory.yoga",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [
+   "Mailchimp"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 50,
+  "elapsed_ms": 950,
+  "pages_scanned": 4
+ },
+ {
+  "domain": "prospectparkyoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "http://www.instagram.com/prospectparkyoga",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Meta Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 63,
+  "elapsed_ms": 891,
+  "pages_scanned": 4
+ },
+ {
+  "domain": "yogatribebrooklyn.com",
+  "reachable": false,
+  "blocked_by_waf": false,
+  "error": "HTTP 409",
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {},
+  "pixels_and_crm": [],
+  "platform": "Custom / Other",
+  "lead_spend_score": 0,
+  "elapsed_ms": 622,
+  "pages_scanned": 0
+ },
+ {
+  "domain": "arise.yoga",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "jillian@arise.yoga",
+  "emails": [
+   "jillian@arise.yoga",
+   "oakland@arise.yoga",
+   "brooklyn@arise.yoga",
+   "sanfrancisco@arise.yoga"
+  ],
+  "email_details": [
+   {
+    "email": "jillian@arise.yoga",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "oakland@arise.yoga",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "brooklyn@arise.yoga",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "sanfrancisco@arise.yoga",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/jewelcityyogabk",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [],
+  "platform": "Squarespace",
+  "lead_spend_score": 63,
+  "elapsed_ms": 1414,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "dayayogastudio.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "studio.dayayoga@gmail.com",
+  "emails": [
+   "studio.dayayoga@gmail.com",
+   "studio.dayashelton@gmail.com"
+  ],
+  "email_details": [
+   {
+    "email": "studio.dayayoga@gmail.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "studio.dayashelton@gmail.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/dayayogastudio",
+   "facebook": "http://www.facebook.com/2008"
+  },
+  "pixels_and_crm": [
+   "Google Analytics 4",
+   "Meta Pixel"
+  ],
+  "platform": "Squarespace",
+  "lead_spend_score": 73,
+  "elapsed_ms": 4773,
+  "pages_scanned": 2
+ },
+ {
+  "domain": "suryayogaacademy.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": null,
+  "emails": [],
+  "email_details": [],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [
+   "+1-201-798-7498"
+  ],
+  "socials": {},
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 43,
+  "elapsed_ms": 6019,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "thepuppyyogacenter.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@thepuppyyogacenter.com",
+  "emails": [
+   "info@thepuppyyogacenter.com",
+   "info@4pawspuppyyoga.ca"
+  ],
+  "email_details": [
+   {
+    "email": "info@thepuppyyogacenter.com",
+    "role": "sales_general"
+   },
+   {
+    "email": "info@4pawspuppyyoga.ca",
+    "role": "sales_general"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [
+   "+1-343-633-2298"
+  ],
+  "socials": {},
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4"
+  ],
+  "platform": "Shopify",
+  "lead_spend_score": 78,
+  "elapsed_ms": 6834,
+  "pages_scanned": 3
+ },
+ {
+  "domain": "purebarre.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "fidi@purebarre.com",
+  "emails": [
+   "fidi@purebarre.com"
+  ],
+  "email_details": [
+   {
+    "email": "fidi@purebarre.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "google_workspace",
+  "phones": [
+   "+12127851222"
+  ],
+  "socials": {
+   "linkedin": "https://www.linkedin.com/company/pure-barre",
+   "instagram": "https://instagram.com/purebarrenyc",
+   "facebook": "https://www.facebook.com/1536613203062934",
+   "x": "https://twitter.com/purebarrenyc",
+   "tiktok": "https://www.tiktok.com/@pure_barre"
+  },
+  "pixels_and_crm": [
+   "Google Ads",
+   "Google Analytics 4",
+   "Google Tag Manager",
+   "Hotjar",
+   "HubSpot",
+   "Klaviyo",
+   "LinkedIn Insight",
+   "Meta Pixel",
+   "Pinterest Tag",
+   "TikTok Pixel",
+   "Zendesk"
+  ],
+  "platform": "Custom / Other",
+  "lead_spend_score": 85,
+  "elapsed_ms": 7164,
+  "pages_scanned": 1
+ },
+ {
+  "domain": "powerflow-yoga.com",
+  "reachable": true,
+  "blocked_by_waf": false,
+  "error": null,
+  "primary_email": "info@powerflownj.com",
+  "emails": [
+   "info@powerflownj.com",
+   "chatham@powerflownj.com",
+   "clifton@powerflownj.com",
+   "jerseycity@powerflownj.com",
+   "livingston@powerflownj.com",
+   "morristown@powerflownj.com"
+  ],
+  "email_details": [
+   {
+    "email": "info@powerflownj.com",
+    "role": "sales_general"
+   },
+   {
+    "email": "chatham@powerflownj.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "clifton@powerflownj.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "jerseycity@powerflownj.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "livingston@powerflownj.com",
+    "role": "direct_or_staff"
+   },
+   {
+    "email": "morristown@powerflownj.com",
+    "role": "direct_or_staff"
+   }
+  ],
+  "has_valid_mx": true,
+  "mx_provider": "custom_smtp",
+  "phones": [],
+  "socials": {
+   "instagram": "https://www.instagram.com/powerflowyoga",
+   "facebook": "https://www.facebook.com/PFYJerseyCity",
+   "x": "https://twitter.com/PowerflowYoga",
+   "youtube": "https://www.youtube.com/channel/UCwtga0F7jEwYJvIQAyZzurg"
+  },
+  "pixels_and_crm": [
+   "Meta Pixel"
+  ],
+  "platform": "WordPress",
+  "lead_spend_score": 72,
+  "elapsed_ms": 18410,
+  "pages_scanned": 4
+ }
+]

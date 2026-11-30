@@ -1,0 +1,66 @@
+{
+ "corpus": {
+  "source": "compass/crawler-google-places (Apify Store actor)",
+  "search_terms": [
+   "auto repair shop",
+   "yoga studio",
+   "plumber",
+   "bakery"
+  ],
+  "location": "Austin, Texas, USA",
+  "map_listings": 100,
+  "urls_with_websites": 66,
+  "unique_domains_enriched": 61,
+  "note": "Real SMB websites pulled from live Google Maps listings - not hand-picked brands."
+ },
+ "actor": {
+  "id": "WioGhOVHtNaeymApn",
+  "slug": "mycelia/b2b-store-domain-enricher",
+  "version": "0.8",
+  "build": "0.8.4",
+  "run_options": {
+   "maxConcurrency": 10,
+   "timeoutSecs": 30,
+   "crawlContactPages": true
+  }
+ },
+ "outcome": {
+  "reachable": 51,
+  "charged_rows": 51,
+  "free_unreachable_rows": 10,
+  "with_email": 46,
+  "email_fill_pct_of_reachable": 90.2,
+  "with_valid_mx": 45,
+  "mx_valid_pct_of_reachable": 88.2,
+  "with_pixels_and_crm": 40,
+  "with_socials": 44,
+  "with_phones": 30,
+  "shopify_stores": 4,
+  "unique_emails_harvested": 77
+ },
+ "latency_ms": {
+  "min": 85,
+  "median": 844,
+  "p90": 3724,
+  "max": 18410
+ },
+ "lead_spend_score": {
+  "min": 23,
+  "median": 72,
+  "max": 95,
+  "qualified_ge_60": 41
+ },
+ "primary_email_role_distribution": {
+  "sales_general": 30,
+  "direct_or_staff": 12,
+  "support_ops": 4
+ },
+ "unreachable_reasons": {
+  "HTTP 404": 5,
+  "HTTP 502": 1,
+  "Failed to perform, curl": 1,
+  "HTTP 401": 1,
+  "blocked_by_waf (HTTP 403)": 1,
+  "HTTP 409": 1
+ }
+}

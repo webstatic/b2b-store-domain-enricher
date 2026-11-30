@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+*.local.json
+raw.json
+slim.json
+.pytest_cache/

@@ -1,0 +1,70 @@
+{
+  "title": "B2B Domain & Shopify Store Enricher Input",
+  "description": "Provide business domains in 'urls' (ideal for MCP agents & quick lists) or 'startUrls' (compatible with Google Maps Scraper & Apify integrations) to extract verified contacts, DNS MX/SPF hosts, GTM ad pixels, and Shopify SKU metrics.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Domains or Website URLs (Simple List)",
+      "type": "array",
+      "description": "List of company domains or URLs (e.g. 'allbirds.com', 'https://gymshark.com'). Ideal for MCP AI agents, API calls, and quick paste lists.",
+      "editor": "stringList",
+      "prefill": [
+        "https://allbirds.com",
+        "https://gymshark.com"
+      ]
+    },
+    "startUrls": {
+      "title": "Start URLs (Google Maps / Apify Integration Objects)",
+      "type": "array",
+      "description": "Optional URL objects ({ 'url': '...' }) piped directly from Google Maps Scraper, Clay, n8n, or saved Request Lists.",
+      "editor": "requestListSources"
+    },
+    "crawlContactPages": {
+      "title": "Crawl Contact, About & Policy Subpages",
+      "type": "boolean",
+      "description": "Automatically discover and crawl up to 3 internal contact, about, and Shopify legal contact pages per domain.",
+      "default": true,
+      "editor": "checkbox"
+    },
+    "verifyDnsMx": {
+      "title": "Verify Live DNS MX & SPF Records",
+      "type": "boolean",
+      "description": "Query live DNS MX and TXT/SPF records to confirm email deliverability and identify Google Workspace, Microsoft 365, Klaviyo, etc.",
+      "default": true,
+      "editor": "checkbox"
+    },
+    "fetchShopifyMetrics": {
+      "title": "Extract Shopify SKU & Pricing Metrics",
+      "type": "boolean",
+      "description": "When a Shopify store is detected, inspect public /products.json catalog data for SKU count, stock ratio, and min/median/max pricing.",
+      "default": true,
+      "editor": "checkbox"
+    },
+    "onlyReachable": {
+      "title": "Output Only Reachable Domains",
+      "type": "boolean",
+      "description": "Skip pushing unreachable or WAF-blocked domains to the output dataset.",
+      "default": false,
+      "editor": "checkbox"
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrent Domains",
+      "type": "integer",
+      "description": "Maximum number of domains enriched in parallel (1 to 40).",
+      "default": 15,
+      "minimum": 1,
+      "maximum": 40,
+      "editor": "number"
+    },
+    "timeoutSecs": {
+      "title": "Per-Domain Wall-Clock Budget (Seconds)",
+      "type": "integer",
+      "description": "Strict wall-clock time budget per domain across homepage, fallback, GTM, and contact subpages.",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 30,
+      "editor": "number"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "domain": { "type": "string", "title": "Domain" },
+      "input_url": { "type": "string", "title": "Input URL" },
+      "final_url": { "type": "string", "title": "Final URL" },
+      "reachable": { "type": "boolean", "title": "Reachable" },
+      "blocked_by_waf": { "type": "boolean", "title": "Blocked by WAF" },
+      "http_status": { "type": "integer", "title": "HTTP Status" },
+      "company_title": { "type": "string", "title": "Company Title" },
+      "meta_description": { "type": "string", "title": "Meta Description" },
+      "lead_spend_score": { "type": "integer", "title": "Lead Spend Score (0-100)" },
+      "primary_email": { "type": ["string", "null"], "title": "Primary Email" },
+      "emails": { "type": "array", "title": "All Verified-Format Emails" },
+      "email_details": { "type": "array", "title": "Role-Ranked Email Details" },
+      "has_valid_mx": { "type": "boolean", "title": "Valid DNS MX" },
+      "mx_provider": { "type": "string", "title": "Email Host (MX)" },
+      "phones": { "type": "array", "title": "Phone Numbers" },
+      "socials": { "type": "object", "title": "Social Profiles" },
+      "platform": { "type": "string", "title": "Web / Store Platform" },
+      "gtm_containers": { "type": "array", "title": "GTM Containers Unwrapped" },
+      "pixels_and_crm": { "type": "array", "title": "Ad Pixels & CRM Stack" },
+      "ecommerce_metrics": { "type": ["object", "null"], "title": "Shopify SKU & Price Metrics" },
+      "pages_scanned": { "type": "integer", "title": "Pages Scanned" },
+      "tls_engine": { "type": "string", "title": "TLS Transport Used" },
+      "elapsed_ms": { "type": "integer", "title": "Elapsed Time (ms)" },
+      "error": { "type": ["string", "null"], "title": "Error / Block Reason" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Lead & Store Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "reachable",
+          "blocked_by_waf",
+          "lead_spend_score",
+          "company_title",
+          "primary_email",
+          "has_valid_mx",
+          "mx_provider",
+          "platform",
+          "pixels_and_crm",
+          "phones"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "startUrls": [
+    {
+      "url": "https://oneyogahouse.com/"
+    },
+    {
+      "url": "https://indigotribeyoga.com/"
+    },
+    {
+      "url": "https://abhayayoga.com/"
+    },
+    {
+      "url": "http://www.warriorbridge.com/"
+    },
+    {
+      "url": "https://thepuppysphere.com/"
+    },
+    {
+      "url": "https://www.hot8yoga.com/"
+    },
+    {
+      "url": "http://www.heatwise-studio.com/"
+    },
+    {
+      "url": "http://www.verayoga.com/"
+    },
+    {
+      "url": "https://idhotyoga.com/"
+    },
+    {
+      "url": "https://urbanstudiosnyc.carrd.co/"
+    },
+    {
+      "url": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/downtown-brooklyn"
+    },
+    {
+      "url": "http://www.brooklynyogaproject.com/"
+    },
+    {
+      "url": "http://thestudio.yoga/"
+    },
+    {
+      "url": "https://puppyyogaus.com/"
+    },
+    {
+      "url": "https://gthryoga.com/"
+    },
+    {
+      "url": "https://www.idhotyoga.com/"
+    },
+    {
+      "url": "https://tangerine.yoga/"
+    },
+    {
+      "url": "https://www.yogabox.com/greenpoint/"
+    },
+    {
+      "url": "https://caraauto.com/"
+    },
+    {
+      "url": "https://www.newxcell.com/"
+    },
+    {
+      "url": "https://hybrid-auto-tech-inc.slue.io/"
+    },
+    {
+      "url": "http://www.manhattanautocare.com/"
+    },
+    {
+      "url": "https://autoactuality.com/"
+    },
+    {
+      "url": "http://repairguysservicecenter.com/"
+    },
+    {
+      "url": "https://www.yogaspace.nyc/"
+    },
+    {
+      "url": "https://kalayogabk.com/"
+    },
+    {
+      "url": "http://www.stmarksyoga.com/"
+    },
+    {
+      "url": "https://www.yogabox.com/prospect-heights/"
+    },
+    {
+      "url": "http://verayoga.com/"
+    },
+    {
+      "url": "https://yoganebula.com/hatha/"
+    },
+    {
+      "url": "http://yogacommonstudio.com/"
+    },
+    {
+      "url": "https://yogasole.com/"
+    },
+    {
+      "url": "http://www.yo-bk.com/"
+    },
+    {
+      "url": "http://www.fyrayoga.com/"
+    },
+    {
+      "url": "https://www.asanasoulpractice.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=2530431282360691968"
+    },
+    {
+      "url": "https://studiooso.com/"
+    },
+    {
+      "url": "https://jivamuktiyoganyc.com/"
+    },
+    {
+      "url": "https://www.chinatownyoga.biz/"
+    },
+    {
+      "url": "http://www.yogamaya.com/"
+    },
+    {
+      "url": "https://theshala.com/"
+    },
+    {
+      "url": "http://suiyoga.com/"
+    },
+    {
+      "url": "http://centeryoganyc.com/"
+    },
+    {
+      "url": "http://sunnysiderepairshop.com/"
+    },
+    {
+      "url": "https://teamily.ai/link/AU6gJMRVCm0"
+    },
+    {
+      "url": "https://www.landbautorepair.com/"
+    },
+    {
+      "url": "http://urbanclassicsautorepair.com/"
+    },
+    {
+      "url": "http://www.salernoservicestation.com/"
+    },
+    {
+      "url": "https://www.autorepairjerseycity.com/"
+    },
+    {
+      "url": "http://www.precisionautorepair.nyc/"
+    },
+    {
+      "url": "https://iyiny.org/"
+    },
+    {
+      "url": "https://www.anyayoga.co/"
+    },
+    {
+      "url": "https://www.equinox.com/clubs/new-york/brooklyn/dumbo?cid=gmb"
+    },
+    {
+      "url": "https://www.theblockyoga.com/"
+    },
+    {
+      "url": "http://www.urbansoulsyoga.com/"
+    },
+    {
+      "url": "https://suryayogaacademy.com/pages/surya-yoga-jersey-city"
+    },
+    {
+      "url": "http://www.omfactory.yoga/"
+    },
+    {
+      "url": "http://www.thepuppyyogacenter.com/"
+    },
+    {
+      "url": "http://www.soukstudio.com/"
+    },
+    {
+      "url": "https://www.prospectparkyoga.com/"
+    },
+    {
+      "url": "https://www.heatwise-studio.com/"
+    },
+    {
+      "url": "https://fyrayoga.com/"
+    },
+    {
+      "url": "http://www.powerflow-yoga.com/studios/jersey-city"
+    },
+    {
+      "url": "http://www.dayayogastudio.com/"
+    },
+    {
+      "url": "https://www.purebarre.com/location/new-york-financial-district-ny?Southutm_source=google&utm_medium=organic&utm_campaign=GPBListing"
+    },
+    {
+      "url": "http://yogatribebrooklyn.com/"
+    },
+    {
+      "url": "http://www.arise.yoga/brooklyn"
+    }
+  ],
+  "crawlContactPages": true,
+  "verifyDnsMx": true,
+  "fetchShopifyMetrics": true,
+  "maxConcurrency": 10,
+  "timeoutSecs": 30
+}

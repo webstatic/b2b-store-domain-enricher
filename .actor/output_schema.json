@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Domain & Store Enricher Output",
+  "properties": {
+    "enrichedDomains": {
+      "type": "string",
+      "title": "Enriched B2B Domains & Stores",
+      "description": "Dataset with one enriched row per unique domain: contacts, MX/SPF deliverability, ad pixels and CRM signals, socials, Shopify catalog metrics, and `lead_spend_score`. Rows for unreachable or WAF-blocked domains are included with `error` set and are never billed.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runSummary": {
+      "type": "string",
+      "title": "Run Telemetry & Fill-Rate Summary",
+      "description": "Key-value record with the run aggregate: domains requested, reachable, `blocked_by_waf`, `with_email`, `with_valid_mx`, `with_pixels`, `shopify_stores`, and `charged_events` (billed events equal reachable domains).",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}

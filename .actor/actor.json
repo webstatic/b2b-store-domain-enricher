@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-store-domain-enricher",
+  "title": "B2B Email Finder & Domain Enricher (Maps Leads, MX, Shopify)",
+  "description": "Enrich business URLs or Google Maps leads with de-obfuscated emails, live DNS MX/SPF verification, GTM-unwrapped ad pixels, social links, and public or headless Shopify SKU pricing metrics.",
+  "version": "0.8",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "defaultMemoryMbytes": 1024,
+  "usesStandbyMode": false,
+  "dockerfile": "./Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
